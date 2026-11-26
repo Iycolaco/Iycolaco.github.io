@@ -3,17 +3,96 @@
   Your name:Isha Colaco
   Your design concept (one sentence):The Real Zen Garden theme that is supposed
   to feel calm and nature like.
-  The colors are #f2f9f1,#ddeedf,#b6cdbd,#5c715e
-
   All of your CSS goes in this file.
 */
+
+
+body{
+    background-color:#edf7ed;
+}
+
 #disclaimer{
     background-color:red;
     font-size: 1.5rem;
+    width:100%;
+    padding-top:0px;
 }
 
 #skip-link{
     display:none;
 }
 
+#utility-nav ul{
+    display:flex;
+    list-style:none;
+    background-color:#287524;
+    padding:10px;
+    padding-left:0;
+    justify-content:space-around;
+}
 
+#utility-nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+#branding img{
+    width:75%;
+    padding-left: 12.5%;
+}
+
+.menu-item a{
+    text-decoration: none;
+    list-style-type: none;
+    padding: 5px;
+    background-color:#194918;
+    color:#ffe4b6;
+    border-radius:5px;
+}
+
+.submenu{
+    display:none;
+}
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+  display: block;
+  text-decoration: none;
+  list-style-type: none;
+  position: absolute;
+  padding: 5px;
+}
+
+.menu li {
+    list-style-type:none;
+}
+
+.menu{
+    display:flex;
+    justify-content: space-around;
+    
+}
+
+.hero-image{
+    width:100%;
+}
+
+@media(max-width:600px){
+    
+    #disclaimer{
+        font-size: 1rem;
+    }
+    .menu{
+        flex-wrap:wrap;
+        padding:10px;
+
+    }
+    .menu-item{
+        padding:10px;
+    }
+    
+    #utility-nav ul{
+        flex-wrap:wrap;
+    }
+}
