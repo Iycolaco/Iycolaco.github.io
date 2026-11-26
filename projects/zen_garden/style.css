@@ -1,9 +1,19 @@
 /*
   ITD110 Zen Garden Project
   Your name:Isha Colaco
-  Your design concept (one sentence):The Real Zen Garden that is calm and
-  quiet with lots of white space.
+  Your design concept (one sentence):The Real Zen Garden theme that is supposed
+  to feel calm and nature like.
   The colors are #f2f9f1,#ddeedf,#b6cdbd,#5c715e
 
   All of your CSS goes in this file.
 */
+#disclaimer{
+    background-color:red;
+    font-size: 1.5rem;
+}
+
+#skip-link{
+    display:none;
+}
+
+
