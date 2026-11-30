@@ -104,6 +104,84 @@ body{
     color:white;
 }
 
+
+.card-list{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 1rem;
+    width:90vw;
+    margin:0 auto;
+    padding:0;
+    text-align: center;
+}
+
+.card img{
+    width:100%;
+    aspect-ratio: 4 / 3;
+    object-fit:cover;
+}
+
+.card a, .date{
+    text-decoration:none;
+    color:#6b4a43;
+}
+
+#news h2{
+    color:#287524;
+    font-weight:bold;
+    text-align:center;
+    margin-top:2rem;
+}
+
+.more-link a{
+    text-decoration:none;
+    color:black;
+    border: 1px black solid;
+    background-color:white;
+    padding:2px;
+}
+
+#events h2{
+    color:#287524;
+}
+
+.event-date{
+    color:#6b4a43;
+}
+
+.event h3 a{
+    text-decoration:none;
+    color:black;
+}
+.quick-link-list{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 1rem;
+    width:90vw;
+    margin:0 auto;
+    padding:0;
+    text-align:center;
+    list-style: none;
+}
+
+
+.quick-link-list li a, .quick-link-list li  img{
+    aspect-ratio: 1/1;
+    object-fit:cover;
+    display:block;
+    width: 75%;
+    margin: 0 auto;
+    list-style: none;
+    padding:0;
+    color:black;
+    text-decoration:none;
+}
+
+#quick-links h2{
+    text-align:center;
+    color: #287524;
+}
+
 @media(max-width:600px){
     
     #disclaimer{
