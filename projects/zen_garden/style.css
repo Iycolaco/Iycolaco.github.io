@@ -165,21 +165,88 @@ body{
 }
 
 
-.quick-link-list li a, .quick-link-list li  img{
+.quick-link-list li a{
+    aspect-ratio: 1/1;
+    object-fit:cover;
+    display:block;
+    list-style: none;
+    color:black;
+    text-decoration:none;
+    padding:30px;
+    font-weight: bold;
+}
+
+.quick-link-list li img{
     aspect-ratio: 1/1;
     object-fit:cover;
     display:block;
     width: 75%;
     margin: 0 auto;
-    list-style: none;
-    padding:0;
-    color:black;
-    text-decoration:none;
 }
 
 #quick-links h2{
     text-align:center;
     color: #287524;
+}
+
+#social img{
+    width: 10vw;
+    padding-left: 5vw;
+}
+#footer-nav ul{
+    display:flex;
+    list-style:none;
+    background-color:black;
+    padding:10px;
+    padding-left:0;
+    justify-content:space-around;
+    border-radius:10px;
+    width:80vw;
+}
+
+#site-footer{
+        text-align: center;
+        display:flex;
+        flex-wrap:wrap;
+        margin-top:20vh;
+}
+
+
+#footer-nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    font-family: 'Akshar',sans-serif;
+}
+
+#site-footer h2{
+    color: #287524;
+}
+
+#district-contact img{
+    width:40vw;
+    padding-left:9vw;
+}
+
+#school-contact{
+    width:45vw;
+    height:40vh;
+}
+
+#school-contact address, #school-contact p{
+    font-size: 1.2rem;
+}
+
+#htmlcss button{
+    border:2px solid black;
+    background-color:#6b4a43;
+    border-radius: 10px;
+    font-weight:bold;
+    padding:2px;
+    font-family:'Akshar', sans-serif; 
+    color:white;
+    width:18vw;
+    margin-left:41vw;
 }
 
 @media(max-width:600px){
@@ -199,4 +266,10 @@ body{
     #utility-nav ul{
         flex-wrap:wrap;
     }
+
+    footer {
+        text-align: center;
+    }
 }
+
+
