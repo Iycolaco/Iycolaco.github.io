@@ -44,8 +44,9 @@ body{
     font-family: 'Akshar',sans-serif;
 }
 
+
 #branding img{
-    width:75vw;
+    width:70vw;
     margin-left:12.5vw;
     padding:0;
 }
@@ -83,7 +84,7 @@ body{
 }
 
 .hero-image{
-    width:100vw;
+    width: 99vw;
     padding:0;
     margin:0;
 }
@@ -145,12 +146,27 @@ body{
     margin-top:2rem;
 }
 
+#news{
+    text-align:center
+}
+
 .more-link a{
     text-decoration:none;
-    color:black;
-    border: 1px black solid;
-    background-color:white;
+    border:2px solid black;
+    background-color:#6b4a43;
+    border-radius: 10px;
+    font-weight:bold;
     padding:2px;
+    font-family:'Akshar', sans-serif; 
+    color:white;
+}
+
+.more-link{
+    padding-bottom: 50px;
+}
+
+#events{
+    text-align: center;
 }
 
 #events h2{
@@ -165,16 +181,28 @@ body{
     text-decoration:none;
     color:black;
 }
+
+.event-list{
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+.event{
+    padding-left: 50px;
+}
+
 .quick-link-list{
     display:grid;
-    grid-template-columns:repeat(3, 1fr);
-    gap: 1rem;
+    grid-template-columns:repeat(4, 1fr);
     width:90vw;
     margin:0 auto;
     padding:0;
     text-align:center;
     list-style: none;
+    gap: 10px;
 }
+
 
 .quick-link-list li a{
     aspect-ratio: 1/1;
@@ -186,32 +214,39 @@ body{
     font-weight: bold;
 }
 
+.quick-link-list li{
+    height: 25vh;
+}
+
 .quick-link-list li img{
-    aspect-ratio: 1/1;
     object-fit:cover;
     display:block;
-    width: 75%;
+    height: 20vh;
     margin: 0 auto;
+    padding-bottom: 20px;
 }
 
 #quick-links h2{
     text-align:center;
     color: #287524;
+    padding: 10px;
 }
 
 #social img{
-    width: 10vw;
-    padding-left: 5vw;
+    display: none;
 }
+
+
+
 #footer-nav ul{
     display:flex;
     list-style:none;
     background-color:black;
     padding:10px;
-    padding-left:0;
     justify-content:space-around;
     border-radius:10px;
-    width:80vw;
+    width:90vw;
+    margin-left: 5vw;
 }
 
 #site-footer{
@@ -279,6 +314,11 @@ address a{
     .menu-item{
         padding:10px;
     }
+
+    .quick-link-list{
+        grid-template-columns:repeat(3, 1fr);
+        gap: 2.5rem;
+    }
     
     #utility-nav ul{
         flex-wrap:wrap;
@@ -292,9 +332,20 @@ address a{
         padding-left: 2vw;
     }
 
-    #footer-nav{
+    #footer-nav ul{
         margin-left: 2vw;
     }
+
+    #hero img{
+        width: 97vw;
+    }
+
+    .event{
+    padding-left: 12.5px;
+    padding-right: 12.5px;
+    }
+
+
 
 }
 
