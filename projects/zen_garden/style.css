@@ -6,7 +6,7 @@
   All of your CSS goes in this file.
 */
 
-@import url('https://bunny.net');
+@import url('https://bunny.net/css');
 
 body{
     background-color:#edf7ed;
@@ -17,6 +17,10 @@ body{
     font-size: 1.5rem;
     width:100%;
     padding-top:0px;
+}
+
+#disclaimer a{
+    color:black;
 }
 
 #skip-link{
@@ -88,6 +92,10 @@ body{
     text-align:center;
 }
 
+.hero-text p{ 
+    font-family: 'Aboreto', sans-serif; 
+}
+
 .hero-text h1{
     color:#287524;
     font-weight:bold;
@@ -124,6 +132,10 @@ body{
 .card a, .date{
     text-decoration:none;
     color:#6b4a43;
+}
+
+.card-list p{
+    font-family: 'Aboreto', sans-serif; 
 }
 
 #news h2{
@@ -164,7 +176,6 @@ body{
     list-style: none;
 }
 
-
 .quick-link-list li a{
     aspect-ratio: 1/1;
     object-fit:cover;
@@ -172,7 +183,6 @@ body{
     list-style: none;
     color:black;
     text-decoration:none;
-    padding:30px;
     font-weight: bold;
 }
 
@@ -248,6 +258,13 @@ body{
     width:18vw;
     margin-left:41vw;
 }
+footer {
+    text-align: center;
+}
+
+address a{
+    color:black;
+}
 
 @media(max-width:600px){
     
@@ -267,9 +284,17 @@ body{
         flex-wrap:wrap;
     }
 
-    footer {
-        text-align: center;
+    #footer-nav ul{
+        font-size: .7rem;
     }
-}
+    
+    #social img{
+        padding-left: 2vw;
+    }
 
+    #footer-nav{
+        margin-left: 2vw;
+    }
+
+}
 
